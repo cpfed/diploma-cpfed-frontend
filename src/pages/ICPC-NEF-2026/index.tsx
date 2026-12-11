@@ -65,7 +65,6 @@ const ICPCNEF2026: NextPage & { noLayout?: boolean } = () => {
                 <header className={styles.hero}>
                     <div className={styles.container}>
                         <div className={styles.topbar}>
-                            <p className={styles.city}>{copy.city}</p>
                             <nav className={styles.languageSwitch} aria-label={copy.language}>
                                 {locales.map((language) => (
                                     <Link
@@ -86,21 +85,13 @@ const ICPCNEF2026: NextPage & { noLayout?: boolean } = () => {
                             <h1 lang="en">
                                 <Image
                                     src={`${artwork}/icpc-lockup.svg`}
-                                    alt="The 2026 ICPC Northern Eurasia Finals"
+                                    alt="The 2026 ICPC Northern Eurasia Finals, Almaty, December 12–13"
                                     width={1104}
                                     height={168}
                                     className={styles.lockup}
                                     priority
                                 />
                             </h1>
-                            <div className={styles.siteLine} lang="en">
-                                <span className={styles.rule} aria-hidden="true" />
-                                <p><strong>Almaty Site</strong> <span>{"//"}</span> 2026–2027</p>
-                                <span className={styles.skyline} aria-hidden="true">
-                                    <span className={styles.rule} />
-                                    <Image src={`${artwork}/almaty-skyline.svg`} alt="" width={591} height={331} />
-                                </span>
-                            </div>
                         </div>
                     </div>
                     <div className={styles.backdrop} aria-hidden="true" />
