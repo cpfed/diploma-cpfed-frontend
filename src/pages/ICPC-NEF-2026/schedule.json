@@ -1,0 +1,199 @@
+{
+    "source": "https://nerc.itmo.ru/regional/nef-2026.html",
+    "copy": {
+        "en": {
+            "metaTitle": "ICPC NEF 2026 Almaty | Schedule",
+            "metaDescription": "Schedule and venue details for the ICPC Northern Eurasia Finals in Almaty on December 12–13, 2026.",
+            "schedule": "Schedule",
+            "skipLink": "Skip to schedule",
+            "language": "Page language",
+            "dayNavigation": "Schedule by day",
+            "city": "Almaty, Kazakhstan",
+            "timeZone": "Almaty time (UTC+5)",
+            "checkIn": "Register and collect your badges at the Al-Farabi Library on December 12 to enter the contest area.",
+            "required": "All three team members must attend.",
+            "venues": "Venues",
+            "map": "Open map",
+            "partners": "Organizers and partners",
+            "source": "Official programme",
+            "backToTop": "Back to top"
+        },
+        "kz": {
+            "metaTitle": "ICPC NEF 2026 Алматы | Кесте",
+            "metaDescription": "Алматыда 12–13 желтоқсанда өтетін ICPC Northern Eurasia Finals 2026 жарысының кестесі мен мекенжайлары.",
+            "schedule": "Іс-шара кестесі",
+            "skipLink": "Кестеге өту",
+            "language": "Бет тілі",
+            "dayNavigation": "Кесте күндері",
+            "city": "Алматы, Қазақстан",
+            "timeZone": "Алматы уақыты (UTC+5)",
+            "checkIn": "Жарыс аймағына кіру үшін командалар 12 желтоқсанда Әл-Фараби кітапханасында тіркеліп, бейдждерін алуы керек.",
+            "required": "Команданың үш қатысушысы да келуі міндетті.",
+            "venues": "Өтетін орындар",
+            "map": "Картадан ашу",
+            "partners": "Ұйымдастырушылар мен серіктестер",
+            "source": "Ресми бағдарлама",
+            "backToTop": "Жоғарыға"
+        },
+        "ru": {
+            "metaTitle": "ICPC NEF 2026 Алматы | Расписание",
+            "metaDescription": "Расписание и адреса площадок ICPC Northern Eurasia Finals 2026 в Алматы 12–13 декабря.",
+            "schedule": "Расписание",
+            "skipLink": "Перейти к расписанию",
+            "language": "Язык страницы",
+            "dayNavigation": "Дни расписания",
+            "city": "Алматы, Казахстан",
+            "timeZone": "Время Алматы (UTC+5)",
+            "checkIn": "Для входа в зону соревнований команды должны зарегистрироваться и получить бейджи 12 декабря в библиотеке Аль-Фараби.",
+            "required": "Присутствие всех трёх участников команды обязательно.",
+            "venues": "Площадки",
+            "map": "Открыть на карте",
+            "partners": "Организаторы и партнёры",
+            "source": "Официальная программа",
+            "backToTop": "Наверх"
+        }
+    },
+    "venues": {
+        "library": {
+            "url": "https://go.2gis.com/GGfR5",
+            "en": {
+                "name": "Al-Farabi Library",
+                "address": "Al-Farabi Kazakh National University, 71/27 Al-Farabi Avenue"
+            },
+            "kz": {
+                "name": "Әл-Фараби кітапханасы",
+                "address": "Әл-Фараби атындағы ҚазҰУ, Әл-Фараби даңғылы, 71/27"
+            },
+            "ru": {
+                "name": "Библиотека Аль-Фараби",
+                "address": "КазНУ им. Аль-Фараби, проспект Аль-Фараби, 71/27"
+            }
+        },
+        "hub": {
+            "url": "https://go.2gis.com/uvxkW",
+            "en": {
+                "name": "Farabi Hub",
+                "address": "Al-Farabi Kazakh National University, 71/20 Al-Farabi Avenue"
+            },
+            "kz": {
+                "name": "Farabi Hub",
+                "address": "Әл-Фараби атындағы ҚазҰУ, Әл-Фараби даңғылы, 71/20"
+            },
+            "ru": {
+                "name": "Farabi Hub",
+                "address": "КазНУ им. Аль-Фараби, проспект Аль-Фараби, 71/20"
+            }
+        },
+        "versailles": {
+            "url": "https://go.2gis.com/3N3Pd",
+            "en": {
+                "name": "Versailles Banquet Hall",
+                "address": "32V Timiryazev Street"
+            },
+            "kz": {
+                "name": "«Версаль» банкет залы",
+                "address": "Тимирязев көшесі, 32В"
+            },
+            "ru": {
+                "name": "Банкетный зал «Версаль»",
+                "address": "Улица Тимирязева, 32В"
+            }
+        }
+    },
+    "days": [
+        {
+            "date": "2026-12-12",
+            "en": { "label": "December 12", "weekday": "Saturday" },
+            "kz": { "label": "12 желтоқсан", "weekday": "Сенбі" },
+            "ru": { "label": "12 декабря", "weekday": "Суббота" },
+            "items": [
+                {
+                    "start": "11:00", "end": "13:00", "venue": "library", "required": true,
+                    "en": "Registration and team reference check",
+                    "kz": "Тіркелу және командалық анықтаманы тексеру",
+                    "ru": "Регистрация и проверка справки команды"
+                },
+                {
+                    "start": "13:00", "end": "14:00", "venue": "library", "required": true,
+                    "en": "Opening ceremony",
+                    "kz": "Ашылу салтанаты",
+                    "ru": "Церемония открытия"
+                },
+                {
+                    "start": "14:00", "end": "15:00", "venue": "library",
+                    "en": "Lunch",
+                    "kz": "Түскі ас",
+                    "ru": "Обед"
+                },
+                {
+                    "start": "15:00", "end": "17:00", "venue": "library", "required": true,
+                    "en": "TechTrack",
+                    "kz": "TechTrack",
+                    "ru": "TechTrack"
+                },
+                {
+                    "start": "15:00", "end": "18:00", "venue": "library",
+                    "en": "Chill Zone and sponsor activities",
+                    "kz": "Демалыс аймағы және серіктестердің іс-шаралары",
+                    "ru": "Зона отдыха и активности партнёров"
+                },
+                {
+                    "start": "19:00", "end": "19:30", "venue": "hub", "required": true,
+                    "en": "Team admission to the contest area",
+                    "kz": "Командалардың жарыс аймағына кіруі",
+                    "ru": "Вход команд в зону соревнований"
+                },
+                {
+                    "start": "19:30", "end": "20:30", "venue": "hub", "required": true,
+                    "en": "Practice round",
+                    "kz": "Жаттығу туры",
+                    "ru": "Пробный тур"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-13",
+            "en": { "label": "December 13", "weekday": "Sunday" },
+            "kz": { "label": "13 желтоқсан", "weekday": "Жексенбі" },
+            "ru": { "label": "13 декабря", "weekday": "Воскресенье" },
+            "items": [
+                {
+                    "start": "11:00", "end": "11:30", "venue": "hub", "required": true,
+                    "en": "Teams arrive at the venue",
+                    "kz": "Командалардың жарыс өтетін жерге келуі",
+                    "ru": "Прибытие команд на площадку"
+                },
+                {
+                    "start": "11:30", "end": "11:50", "venue": "hub", "required": true,
+                    "en": "Team admission to the contest area",
+                    "kz": "Командалардың жарыс аймағына кіруі",
+                    "ru": "Вход команд в зону соревнований"
+                },
+                {
+                    "start": "12:00", "end": "17:00", "venue": "hub", "required": true, "isFinal": true,
+                    "en": "ICPC Northern Eurasia Finals",
+                    "kz": "ICPC Солтүстік Еуразия финалы",
+                    "ru": "Финал ICPC Северной Евразии"
+                },
+                {
+                    "start": "17:30", "end": "19:00", "venue": "library",
+                    "en": "Chill Zone",
+                    "kz": "Демалыс аймағы",
+                    "ru": "Зона отдыха"
+                },
+                {
+                    "start": "19:30", "end": "20:30", "venue": "versailles",
+                    "en": "Dinner hosted by Revolut",
+                    "kz": "Revolut ұсынған кешкі ас",
+                    "ru": "Ужин от Revolut"
+                },
+                {
+                    "start": "20:00", "end": "21:00", "venue": "versailles", "required": true,
+                    "en": "Awards ceremony",
+                    "kz": "Марапаттау салтанаты",
+                    "ru": "Церемония награждения"
+                }
+            ]
+        }
+    ]
+}
