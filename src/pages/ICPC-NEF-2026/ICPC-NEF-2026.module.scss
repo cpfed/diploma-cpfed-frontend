@@ -50,7 +50,14 @@
 }
 
 .hero {
-    background: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100svh;
+    border-bottom: 1px solid var(--line);
+    background:
+        linear-gradient(180deg, #fff 42%, rgb(255 255 255 / 0%) 82%),
+        #fff url("/images/events/ICPC-NEF-2026/backdrop.png") center bottom / max(100%, 50rem) auto no-repeat;
 }
 
 .topbar,
@@ -97,9 +104,17 @@
     }
 }
 
+.heroContent {
+    display: grid;
+    flex: 1;
+    align-content: center;
+    justify-items: center;
+    gap: clamp(1.25rem, 3vh, 2.25rem);
+    padding-block: 1.5rem clamp(2rem, 13vh, 7.5rem);
+}
+
 .brand {
-    width: min(100%, 64rem);
-    margin: clamp(1.5rem, 3vw, 2.5rem) auto clamp(1rem, 2.5vw, 1.875rem);
+    width: min(100%, 68rem);
 }
 
 .lockup {
@@ -108,6 +123,7 @@
     height: auto;
 }
 
+.scheduleLink,
 .dayLinks a {
     display: inline-flex;
     align-items: center;
@@ -122,11 +138,11 @@
     }
 }
 
-.backdrop {
-    height: clamp(3.5rem, 7vw, 6.25rem);
-    background:
-        linear-gradient(180deg, #fff, rgb(255 255 255 / 0%) 82%),
-        url("/images/events/ICPC-NEF-2026/backdrop.png") center bottom / max(100%, 50rem) auto no-repeat;
+.scheduleLink {
+    min-height: 3rem;
+    padding-inline: .75rem;
+    background: #fff;
+    border-bottom: 1px solid var(--blue);
 }
 
 .schedule,
@@ -203,8 +219,7 @@
 }
 
 .timeline,
-.venueList,
-.partners {
+.venueList {
     list-style: none;
 }
 
@@ -253,8 +268,7 @@
     }
 }
 
-.venues,
-.partnerSection {
+.venues {
     h2 {
         margin-bottom: 1.2rem;
         font-size: clamp(1.7rem, 3vw, 2.4rem);
@@ -310,62 +324,20 @@
     }
 }
 
-.partnerSection {
-    margin: 0;
-    padding-block: clamp(2rem, 4.5vw, 3.75rem);
-    border-block: 1px solid var(--line);
-    background: #fff;
-}
-
-.partners {
-    --logo-gap: clamp(.75rem, 1.1vw, 1rem);
-
-    display: grid;
-    grid-template-columns: repeat(10, minmax(0, 1fr));
-    column-gap: var(--logo-gap);
-
-    li {
-        aspect-ratio: 1;
-    }
-
-    img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-    }
-}
-
 .footer {
     flex-wrap: wrap;
     padding-block: 1.5rem;
+    border-top: 1px solid var(--line);
 }
 
 @media (max-width: 54rem) {
     .days {
         grid-template-columns: minmax(0, 1fr);
     }
-
-    .partners {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-    }
 }
 
 @media (max-width: 46rem) {
     .venueList {
         grid-template-columns: minmax(0, 1fr);
-    }
-}
-
-@media (max-width: 27rem) {
-    .partners {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-
-        li {
-            flex: 0 0 calc((100% - 2 * var(--logo-gap)) / 3);
-            min-width: 0;
-        }
     }
 }

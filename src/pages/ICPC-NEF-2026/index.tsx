@@ -31,18 +31,6 @@ type ScheduleDay = Record<Locale, { label: string; weekday: string }> & {
 
 const days = schedule.days as ScheduleDay[];
 const artwork = "/images/events/ICPC-NEF-2026";
-const partners = [
-    { file: "icpc-foundation", name: "ICPC Foundation", width: 320 },
-    { file: "jetbrains", name: "JetBrains", width: 388 },
-    { file: "huawei", name: "Huawei", width: 320 },
-    { file: "yandex", name: "Yandex", width: 320 },
-    { file: "kaspi", name: "Kaspi.kz", width: 388 },
-    { file: "revolut", name: "Revolut", width: 320 },
-    { file: "astana-hub", name: "Astana Hub", width: 350 },
-    { file: "higgsfield", name: "Higgsfield", width: 321 },
-    { file: "cpfed", name: "CPFED", width: 320 },
-    { file: "kaznu", name: "Al-Farabi Kazakh National University", width: 320 },
-];
 
 const ICPCNEF2026: NextPage & { noLayout?: boolean } = () => {
     const router = useRouter();
@@ -81,20 +69,22 @@ const ICPCNEF2026: NextPage & { noLayout?: boolean } = () => {
                                 ))}
                             </nav>
                         </div>
-                        <div className={styles.brand}>
-                            <h1 lang="en">
-                                <Image
-                                    src={`${artwork}/icpc-lockup.svg`}
-                                    alt="The 2026 ICPC Northern Eurasia Finals, Almaty, December 12–13"
-                                    width={1104}
-                                    height={168}
-                                    className={styles.lockup}
-                                    priority
-                                />
-                            </h1>
-                        </div>
                     </div>
-                    <div className={styles.backdrop} aria-hidden="true" />
+                    <div className={`${styles.container} ${styles.heroContent}`}>
+                        <h1 className={styles.brand} lang="en">
+                            <Image
+                                src={`${artwork}/icpc-lockup.svg`}
+                                alt="The 2026 ICPC Northern Eurasia Finals, Almaty, December 12–13"
+                                width={1104}
+                                height={168}
+                                className={styles.lockup}
+                                priority
+                            />
+                        </h1>
+                        <a href="#schedule" className={styles.scheduleLink}>
+                            {copy.schedule}<ArrowDownIcon aria-hidden="true" />
+                        </a>
+                    </div>
                 </header>
 
                 <section id="schedule" tabIndex={-1} className={`${styles.container} ${styles.schedule}`} aria-labelledby="schedule-title">
@@ -170,19 +160,6 @@ const ICPCNEF2026: NextPage & { noLayout?: boolean } = () => {
                             </li>
                         ))}
                     </ul>
-                </section>
-
-                <section className={styles.partnerSection} aria-labelledby="partners-title">
-                    <div className={styles.container}>
-                        <h2 id="partners-title">{copy.partners}</h2>
-                        <ul className={styles.partners} role="list">
-                            {partners.map(({ file, name, width }) => (
-                                <li key={file}>
-                                    <Image src={`${artwork}/partners/${file}.svg`} alt={name} width={width} height={320} />
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
                 </section>
 
                 <footer className={`${styles.container} ${styles.footer}`}>

@@ -13,7 +13,6 @@
             "required": "All three team members must attend.",
             "venues": "Venues",
             "map": "Open map",
-            "partners": "Organizers and partners",
             "source": "Official programme",
             "backToTop": "Back to top"
         },
@@ -29,7 +28,6 @@
             "required": "Команданың үш қатысушысы да келуі міндетті.",
             "venues": "Өтетін орындар",
             "map": "Картадан ашу",
-            "partners": "Ұйымдастырушылар мен серіктестер",
             "source": "Ресми бағдарлама",
             "backToTop": "Жоғарыға"
         },
@@ -45,7 +43,6 @@
             "required": "Присутствие всех трёх участников команды обязательно.",
             "venues": "Площадки",
             "map": "Открыть на карте",
-            "partners": "Организаторы и партнёры",
             "source": "Официальная программа",
             "backToTop": "Наверх"
         }
